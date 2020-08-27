@@ -48,6 +48,14 @@
 </tr>
 <tr>
 <td>UC5</td>
+<td>Sugestão de Usuários</td>
+<td>Sugestão de usuários que tenham categorias presentes na lista de categorias pendentes do grupo.</td>
+<td>
+<ul>Usuário, Grupo, Categorias Pendentes, Categorias</ul>
+</td>
+</tr>
+<tr>
+<td>UC6</td>
 <td>Convidar Usuário</td>
 <td>O usuário pode convidar outros usuários para fazer parte de um grupo. Só serão sugeridos usuários que tenham categorias presentes nas categorias pendentes de grupos daquele que deseja convidar.</td>
 <td>
@@ -55,7 +63,15 @@
 </td>
 </tr>
 <tr>
-<td>UC6</td>
+<td>UC7</td>
+<td>Sugestão de Grupos</td>
+<td>Sugestão de usuários sem grupo e com categorias as categorias ainda pendentes no grupo.</td>
+<td>
+<ul>Usuário, Grupo, Categorias Pendentes, Categorias</ul>
+</td>
+</tr>
+<tr>
+<td>UC8</td>
 <td>Solicitar Participação em Grupo</td>
 <td>O usuário pode solicitar a participação em um grupo. Só serão sugeridos grupos que tenham alguma das categorias do usuário presente nas categorias pendentes.</td>
 <td>
@@ -63,7 +79,7 @@
 </td>
 </tr>
 <tr>
-<td>UC7</td>
+<td>UC9</td>
 <td>Aceitar Convite/Solicitação</td>
 <td>Verificar se as categorias pendentes e a quantidade de usuários para aquele grupo ainda não foram atendidas.</td>
 <td>
@@ -71,7 +87,7 @@
 </td>
 </tr>
 <tr>
-<td>UC8</td>
+<td>UC10</td>
 <td>Notificações</td>
 <td>Informar usuários sobre alterações no sistema.</td>
 <td>
